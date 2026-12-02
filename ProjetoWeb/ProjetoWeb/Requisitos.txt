@@ -1,0 +1,42 @@
+O desenvolvimento de interfaces é o projeto e execução da camada de visão de um sistema, bem como sua capacidade funcional de resolver um problema. Tem como principal objetivo adaptar um produto as necessidades de seus usuários, por meio de elementos visuais, preocupando-se prioritariamente com o uso e funcionamento da solução.
+
+
+Neste trabalho você terá que apresentar uma solução, no formato de um sistema de gestão, para um problema real. Por exemplo, a interface de um sistema de gestão de empresas do ramo têxtil para redução da perda de tecido na confecção de camisas; a interface para o controle de uma oficina mecânica para gerar receita com o descarte de óleo usado; a interface de um sistema para solicitar suporte de forma que a resposta seja instantânea em uma empresa de telecomunicações, a administração de uma loja virtual de livros usados que estejam próximo da minha casa.
+
+Até o final da primeira aula todas as duplas deverão ter apresentado para a turma o problema que irão resolver.
+
+No mundo dos negócios, um problema é uma dor, uma frustração, uma barreira ou uma necessidade insatisfeita que um grupo de pessoas (o mercado-alvo) enfrenta no dia a dia.
+A solução é a resposta estratégica e a proposta de valor que cura a dor do cliente. É o "como" você resolve o problema de forma mais rápida, barata, fácil ou prazerosa do que as alternativas já existentes.
+O software é a ferramenta tecnológica, o meio físico ou digital pelo qual a solução é entregue. A solução, por sua vez, envolve todo o modelo de negócio, a experiência do usuário e o valor gerado.
+
+Os entregáveis deste trabalho são:
+
+
+1. Documento de Projeto de interface.
+    a. Nome.
+    b. Logo do produto
+    c. Problema que resolve. Obrigatoriamente detalhar com referências (internet, livros, artigos, imagens, tabelas), fazendo as devidas citações conforme norma ABNT de escrita científica.
+    d. Descrição da solução. Textualmente, apresentar como resolve o problema do item b (imagens, fluxogramas, diagramas).
+    e. Público alvo. Descrever detalhadamente quem utilizará o sistema.
+    f. Requisitos funcionais. No mínimo 10 RF.
+        - 1 RF deverá contemplar integração com o API Ninjas (não pode ser a de Logos).
+        - 1 RF deverá contemplar integração com alguma outra API aberta/grátis.
+        - 1 RF deverá contemplar o uso do Data Tables.
+        - 1 RF deverá contemplar uma tela de login com o recurso de ocultar/exibir a senha.
+        - 1 RF deverá contemplar a opção do usuário escolher um Dark Mode persistente, na tela o usuário poderá alternar entre o Modo Escuro e Claro.
+    g. Wireframes (protótipos). Apresentar as telas da solução e os fluxos de navegação. É necessário desenhar no mínimo 10 wireframes.
+        - Todas as telas devem seguir um padrão de interface (ex.: cabeçalho, menu superior ou lateral, área de conteúdo e rodapé).
+
+Você pode usar para prototipar: 
+
+https://whimsical.com/
+https://proto.io/
+https://www.figma.com/prototyping/
+ 
+
+2. Implementação da interface.
+a. Projeto da interface Web implementada em HTML, CSS e Javascript.
+b. A implementação deverá ser feita utilizando Flexbox, Grid Layout ou Bootstrap.
+c. Será utilizado apenas HTML, CSS e JavaScript para o desenvolvimento deste trabalho.
+d. A página deve ser hospedada em um servidor para disponibilização de acesso via URL/Link em provedores como AWS, Azure, GCP ou afins.
+e. O fluxo de navegação deve simular perfeitamente o uso da plataforma, tendo o login aparentemente funcional, a navegação do menu alternando entre as opções, ao salvar um item deve exibir mensagem de sucesso, ao excluir um item exibir mensagem de erros, e assim por diante, utilizando os conceitos interface homem computador.
